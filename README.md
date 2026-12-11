@@ -39,12 +39,12 @@ Read more about me, my work and my projects on [my website](https://antoinemcx.f
   <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 3 hrs 29 mins
+Total Time: 4 hrs 13 mins
 
-Vue          2 hrs 41 mins         ███████████████████▒░░░░░   76.90 %
-JSON         34 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.40 %
-TypeScript   8 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 %
-CSS          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.88 %
+Vue          2 hrs 58 mins         █████████████████▓░░░░░░░   70.41 %
+JSON         37 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.66 %
+TypeScript   25 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.19 %
+CSS          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.39 %
 ```
 
 <!--END_SECTION:waka-->

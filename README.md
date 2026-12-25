@@ -39,12 +39,12 @@ Read more about me, my work and my projects on [my website](https://antoinemcx.f
   <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 17 hrs 58 mins
+Total Time: 18 hrs 13 mins
 
-C#                                 7 hrs 9 mins          █████████▓░░░░░░░░░░░░░░░   38.52 %
-Markdown                           5 hrs 34 mins         ███████▒░░░░░░░░░░░░░░░░░   29.98 %
-Vue                                2 hrs 44 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.72 %
-TypeScript                         1 hr 31 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 %
+C#            5 hrs 43 mins         ███████▓░░░░░░░░░░░░░░░░░   30.39 %
+TypeScript    5 hrs 11 mins         ███████░░░░░░░░░░░░░░░░░░   27.55 %
+Markdown      3 hrs 33 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.85 %
+Vue           2 hrs 5 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.12 %
 ```
 
 <!--END_SECTION:waka-->
